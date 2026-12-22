@@ -300,4 +300,5 @@ participating hospitals cooperate to supply current verified providers and
 actual appointment availability, and healthcare privacy, security, clinical
 safety, accessibility, and operational reviews are completed.
 #   a i - s m a r t - h o p s i t a l - q u e u e - w a i t - t i m e - p r e d i c t i o n - s y s t e m  
+ #   A I - H O S P I T A L - Q U E U E - M A N A G E M E N T - S Y S T E M  
  
